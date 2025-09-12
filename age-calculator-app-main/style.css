@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f0f0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.calculator {
+  background: #fff;
+  padding: 2.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 45%;
+  height: 75vh;
+  border-radius: 20px 20px 100px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: row;
+  justify-items: flex-start;
+  margin: 0.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin: 0 1rem;
+  width: 30%;
+  gap: 0.5rem;
+}
+
+.input-group label {
+  font-size: 0.7rem;
+  color: #808080;
+  letter-spacing: 2px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.input-group input {
+  padding: 0.8rem;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: black;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+}
+
+.input-group input:active,
+.input-group input:focus,
+.input-group input:hover {
+  border: 1px solid #874bff;
+  outline: none;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+}
+
+hr {
+  flex-grow: 1;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.divider button {
+  background: #874bff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.divider button img {
+  width: 30px;
+  height: 36px;
+}
+
+.result {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding-left: 1rem;
+  padding-top: 1rem;
+  gap: 0;
+}
+
+.result p {
+  font-size: 3.5rem;
+  color: black;
+  font-weight: 1000;
+  font-style: italic;
+  line-height: 0.5;
+  margin-bottom: 1rem;
+}
+
+.result p span {
+  color: #874bff;
+  font-size: 3.5rem;
+}
+
+.input-group.error {
+  color: #fd6065;
+  font-size: 0.7rem;
+  /* margin-top: -0.5rem; */
+  margin-left: 0.2rem;
+}
+
+.error-message {
+  color: #fd6065;
+  font-size: 0.7rem;
+  margin-top: -0.2rem;
+}
+
+@media (max-width: 480px) {
+  .calculator {
+    width: 85%;
+    height: 75vh;
+    padding: 1rem;
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    margin: 0.8rem;
+    width: 25%;
+    gap: 0.2rem;
+  }
+
+  .input-group label {
+    font-size: 0.5rem;
+  }
+
+  .input-group input {
+    padding: 6px;
+    font-size: 0.8rem;
+  }
+
+  .input-group input:active,
+  .input-group input:focus,
+  .input-group input:hover {
+    border: 1px solid #874bff;
+    outline: none;
+  }
+
+  .divider {
+    flex-direction: column;
+  }
+
+  hr {
+    flex-grow: 1;
+    border: none;
+    border-top: 1px solid #ccc;
+  }
+
+  .divider button img {
+    width: 30px;
+    height: 36px;
+  }
+
+  .result p {
+    font-size: 2.8rem;
+  }
+
+  .result p span {
+    font-size: 2.8rem;
+  }
+
+  .input-group.error {
+    font-size: 0.5rem;
+  }
+
+  .error-message {
+    font-size: 0.5rem;
+  }
+}
